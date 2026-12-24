@@ -11,3 +11,6 @@
 *.pdf binary
 *.pptx binary
 *.parquet binary
+
+# Generated interactive visualization with embedded Plotly.js
+outputs/revision/stablecoin_yield_interactive.html linguist-generated

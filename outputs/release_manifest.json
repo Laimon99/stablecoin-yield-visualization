@@ -11,8 +11,8 @@
     },
     {
       "path": ".gitattributes",
-      "size_bytes": 222,
-      "checksum": "sha256:f6e02f35fbb7a2feebf4a40f7168ce206d1ac13cf5fcdccc4bc9ec6bb1cdbcb2"
+      "size_bytes": 355,
+      "checksum": "sha256:1162ad2deb86b005723e181af8b36b3c74fc4224fb4290c4d042397ea4706e34"
     },
     {
       "path": ".github/workflows/ci.yml",
