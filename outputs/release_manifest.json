@@ -46,8 +46,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 8473,
-      "checksum": "sha256:bff56d28a5e117e7b7203716e7c7ab7f866e4294e8c699cd6aef036cb0ab5ef3"
+      "size_bytes": 7547,
+      "checksum": "sha256:f448201301910e8bab4aea06cd624cd8b809a2a53d862ad33adabed6fd529619"
     },
     {
       "path": "config/metrics.yaml",
@@ -106,8 +106,8 @@
     },
     {
       "path": "docs/exam_submission.md",
-      "size_bytes": 1754,
-      "checksum": "sha256:481541654c78e6fcd27ddaa06d63b25f9d290acb25e36d07d3ae88c60436671a"
+      "size_bytes": 2485,
+      "checksum": "sha256:4dc4dac2d226052828f18cfae375f39fe7c42a77e33290403e09642981468646"
     },
     {
       "path": "docs/feedback_response.md",

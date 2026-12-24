@@ -30,3 +30,14 @@ The final presentation uses 450 events selected using consecutive calendar obser
 Earlier presentations and reports remain available for comparison and retain their historical results. The [original integrity record](exam_presentation_integrity.md) refers to the original deck, not this final PDF.
 
 Portfolio documentation added after the snapshot does not alter its PDF, deck or analytical results. Future analytical revisions should receive a new version rather than replacing this tag.
+
+## Earlier presentations and reports
+
+The earlier event analysis used 453 events. The final study requires consecutive calendar days and uses 450 events. These files preserve the original results for comparison.
+
+- [First revised presentation, 17 pages](../outputs/revision/Simone_Ragusini_945119_Stablecoin_Yield.pdf)
+- [Revised analytical report, 20 pages](../outputs/revision/Simone_Ragusini_945119_Report.pdf)
+- [Original presentation, 14 pages](../outputs/presentation/stablecoin_yield_presentation.pdf)
+- [Original analytical report, 16 pages](../outputs/report/stablecoin_yield_report.pdf)
+- [Response to instructor feedback](feedback_response.md)
+- [Original presentation integrity record](exam_presentation_integrity.md)
