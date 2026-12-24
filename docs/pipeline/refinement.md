@@ -48,22 +48,63 @@ submission, editable presentation and earlier versions.
 
 ## Public aggregate reconstruction
 
-From a clone of the repository, with Python 3.11+ and uv:
+From the repository root, install the locked dependencies with Python 3.11+
+and uv. The chart rebuild uses public files and needs no API key.
 
 ```sh
 uv sync --frozen --extra dev
-uv run python scripts/refine_submission.py
+uv run python scripts/refine_submission.py --output-dir tmp/rebuilt
 ```
 
-This command reads `outputs/refinement/report_summary.json`, corrected event
-aggregates and the historical published survival/depeg tables. It checks event
-headlines against the event table and rebuilds the Matplotlib graphics without
-provider API calls. `--output-dir PATH` writes graphics to a separate directory.
-It does not independently reconstruct the private historical raw data or the
-pool bootstrap. On Windows with Python 3.11 and accented checkout paths, use
+The command writes five PNGs to `tmp/rebuilt`. Omitting `--output-dir` writes
+to `outputs/refinement` and can replace the published charts in your checkout.
+
+| What the command does | Public inputs |
+| --- | --- |
+| Replots the survival curve and its pointwise confidence interval | [Episode survival estimates](../../outputs/tables/episode_survival.csv) |
+| Replots APY and relative TVL around yield spikes | [Corrected event aggregates](../../outputs/refinement/apy_tvl_event_response.csv) |
+| Replots the USDC price and pool APY around the depeg | [Depeg event study](../../outputs/tables/depeg_event_study.csv) |
+| Checks event counts, median APY and median TVL ratios at days −7, 0, 7 and 30 | Corrected event aggregates and the [published summary](../../outputs/refinement/report_summary.json) |
+| Prints the saved audit, including paired estimates and the bootstrap interval | [Audit recorded from the historical panel](../../outputs/refinement/refinement_audit.json) |
+
+### Automated public checks
+
+After the dependency sync, run the [same tests as CI](../../tests/integration/test_public_reproduction.py).
+
+```sh
+uv run --offline --no-sync pytest -vv tests/integration/test_public_reproduction.py
+```
+
+The tests read the CSVs directly and compare these seven values with the
+September results. The table shows the rounded values used in the study.
+
+| Source | Indicators |
+| --- | --- |
+| Survival curve | 2,668 episodes at the start, a median duration of 2 days and 6.22% survival beyond day 30 |
+| Corrected event table | 450 events on day 0, median APY of 18.09% on day 0 and 8.24% on day 30, and a median day-30 TVL ratio of 1.69 |
+
+The median is the first day the published survival curve reaches 50% or less.
+These checks use the published estimates. Re-estimating the curve from
+individual episodes requires the historical data.
+
+The chart tests run the script in a temporary directory with only the five
+public inputs above. They block Python network lookups and connections, then
+compare PNG dimensions and decoded pixels against the originals. Changes to
+compression or file metadata alone do not affect the comparison.
+
+On Windows with Python 3.11 and accented checkout paths, use
 `$env:PYTHONPATH = (Resolve-Path src).Path` if editable imports fail.
 
-With the author's existing historical analytical panel:
+### Checks that require the private snapshot
+
+The published event table has 450 events on day 0 and 439 on day 30. It
+cannot identify the same 439 events at both dates. Their initial median APY
+of 17.96% comes from the saved audit. Printing that audit does not rerun
+the paired comparison or the 2,000 pool bootstrap replicates.
+
+The following command needs the original pool-day panel and episode records
+under `data/analytical/`. Run it in a separate checkout because it rewrites
+the refined evidence files.
 
 ```sh
 uv run python scripts/refine_submission.py --refresh-local

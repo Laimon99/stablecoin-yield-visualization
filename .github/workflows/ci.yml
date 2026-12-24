@@ -31,5 +31,8 @@ jobs:
       - name: Lint
         run: uv run ruff check src scripts tests
 
-      - name: Test
-        run: uv run pytest
+      - name: Verify seven public indicators and rebuild five charts
+        run: uv run --offline --no-sync pytest -vv tests/integration/test_public_reproduction.py
+
+      - name: Run remaining tests
+        run: uv run pytest --ignore=tests/integration/test_public_reproduction.py
