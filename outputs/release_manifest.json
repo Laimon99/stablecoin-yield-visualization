@@ -1,8 +1,8 @@
 {
   "project": "stablecoin_yield",
   "mode": "full",
-  "created_at": "2026-12-24T22:19:57.840564Z",
-  "file_count": 170,
+  "created_at": "2026-12-24T22:44:17.555104Z",
+  "file_count": 171,
   "files": [
     {
       "path": ".env.example",
@@ -16,8 +16,8 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "size_bytes": 672,
-      "checksum": "sha256:89fc63270089adbaf2438cdbc1ae95fcc7a73bbb41c94d02cdb0d5b177023bd7"
+      "size_bytes": 909,
+      "checksum": "sha256:2693ef8369b7f86359c1a709ecad0741c9138da5bcaf09f440bde76ca96fbef1"
     },
     {
       "path": ".gitignore",
@@ -46,8 +46,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 7714,
-      "checksum": "sha256:52c155cc3c63937631a5109c7532db048278aa5a3574c16c5908bed95482c157"
+      "size_bytes": 8173,
+      "checksum": "sha256:c67d0a8781e1e113c086d9ab4f8613615038c75de1c481be1ead98aeb73b0f60"
     },
     {
       "path": "config/metrics.yaml",
@@ -171,8 +171,8 @@
     },
     {
       "path": "docs/pipeline/refinement.md",
-      "size_bytes": 5242,
-      "checksum": "sha256:b3850fc9e08c10790df82cba90a8763291e50f87e3162ff7995d8b6e0424757b"
+      "size_bytes": 7538,
+      "checksum": "sha256:a38ae5c36359ebf69026346f1a8b592755ba781313756cdd2ac70d96cb7a91fa"
     },
     {
       "path": "docs/pipeline/reproduction.md",
@@ -783,6 +783,11 @@
       "path": "tests/integration/test_presentation_outputs.py",
       "size_bytes": 1339,
       "checksum": "sha256:d03f3df1d93bf566b165d0b1c9349d664ac71dfb29bba6b1546ae0b672a3a611"
+    },
+    {
+      "path": "tests/integration/test_public_reproduction.py",
+      "size_bytes": 3721,
+      "checksum": "sha256:cb322b5548169570dab5867de806d43709045610ad060fd7e462b52b26706951"
     },
     {
       "path": "tests/integration/test_report_generation.py",

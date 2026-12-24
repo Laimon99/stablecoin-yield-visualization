@@ -59,10 +59,18 @@ Use Python 3.11+ and [uv](https://docs.astral.sh/uv/).
 git clone https://github.com/Laimon99/stablecoin-yield-visualization.git
 cd stablecoin-yield-visualization
 uv sync --frozen --extra dev
-uv run python scripts/refine_submission.py
+uv run python scripts/refine_submission.py --output-dir tmp/rebuilt
 ```
 
-The final command checks event headlines against the published table and rebuilds static charts without API calls. Add `--output-dir PATH` to write the graphics elsewhere. See the [reproduction details](docs/pipeline/refinement.md#public-aggregate-reconstruction).
+The command checks the event table and rebuilds five charts in `tmp/rebuilt` from public aggregates. It prints a saved audit. Recomputing the paired comparison and pool bootstrap requires the original private snapshot.
+
+To run the same [public checks](tests/integration/test_public_reproduction.py) as GitHub Actions, use the command below after installing the dependencies. It verifies seven headline figures and compares all five rebuilt charts with the published PNGs.
+
+```sh
+uv run --offline --no-sync pytest -vv tests/integration/test_public_reproduction.py
+```
+
+See [what you can reproduce](docs/pipeline/refinement.md#public-aggregate-reconstruction) for the inputs and limits of each check.
 
 <details>
 <summary>Quality checks, live data and environment notes</summary>
