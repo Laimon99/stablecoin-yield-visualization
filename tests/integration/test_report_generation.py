@@ -1,13 +1,29 @@
 from __future__ import annotations
 
+import json
+import re
 from pathlib import Path
 
 import pandas as pd
 import pytest
 
 from stablecoin_yield.reporting import build_summary
+from stablecoin_yield.reporting.builder import render_markdown
 
 ROOT = Path(__file__).resolve().parents[2]
+
+
+def test_published_report_images_resolve_from_the_report_directory() -> None:
+    directory = ROOT / "outputs" / "report"
+    summary = json.loads((directory / "report_summary.json").read_text(encoding="utf-8"))
+    published = (directory / "stablecoin_yield_report.md").read_text(encoding="utf-8")
+    images = re.compile(r"!\[.*?\]\((.*?)\)")
+    links = images.findall(published)
+    assert len(set(links)) == 8
+    assert images.findall(render_markdown(ROOT, summary)) == links
+    for link in links:
+        assert link.startswith("../figures/")
+        assert (directory / link).is_file()
 
 
 def test_report_generation_outputs_markdown_pdf_and_summary() -> None:

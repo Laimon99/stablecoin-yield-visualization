@@ -1,5 +1,7 @@
 # Decision Log
 
+> **Project archive.** This record reflects the work at the time it was written. See the [documentation index](../README.md) for the current study and reproduction steps.
+
 ## D-001 - Stablecoin Yield selected as final project
 
 **Date:** 2026-07-08
@@ -23,7 +25,7 @@ exclude provider payloads and row-level generated datasets, and publish a clean 
 and no ambiguous redistribution of third-party material.
 **Consequences:** Frozen aggregate outputs remain visible; exact historical raw payloads remain in
 the verified local backup rather than the public repository.
-**Evidence:** `docs/portfolio_readiness_audit.md`, `NOTICE.md`.
+**Evidence:** `docs/archive/portfolio_readiness_audit.md`, `NOTICE.md`.
 **Owner:** Codex.
 
 ## D-009 - Freeze the accepted exam presentation
@@ -35,7 +37,7 @@ the verified local backup rather than the public repository.
 regressions before the exam.
 **Consequences:** Future presentation revisions require a new filename; the committed exam deck
 remains immutable.
-**Evidence:** `docs/exam_presentation_integrity.md`.
+**Evidence:** `docs/academic/exam_presentation_integrity.md`.
 **Owner:** Codex.
 
 ## D-002 - Primary unit and grain
@@ -90,7 +92,7 @@ remains immutable.
 **Decision:** Use source IDs where available and a documented preferred-symbol override table for high-impact ticker collisions.  
 **Rationale:** The project needs stable pool exposure mapping for depeg windows and pool categorization. A pure ticker lookup silently maps some pools to the wrong stablecoin entity.  
 **Consequences:** Pools retain `entity_resolution_confidence`, `manual_review_required` and `entity_resolution_note`; manual overrides are visible and testable rather than hidden.  
-**Evidence:** `src/stablecoin_yield/transformation/entities.py`, `docs/entity_resolution.md`, regression test for observed depeg exposure.  
+**Evidence:** `src/stablecoin_yield/transformation/entities.py`, `docs/research/entity_resolution.md`, regression test for observed depeg exposure.\
 **Owner:** Codex.
 
 ## D-007 - Depeg event selection uses reviewed historical stress events before raw maxima

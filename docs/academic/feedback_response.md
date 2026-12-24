@@ -1,5 +1,7 @@
 # Revisione dopo il feedback del docente
 
+> **Revisione del progetto.** La [scheda della consegna di settembre](exam_submission.md) distingue le versioni e riporta i collegamenti ai file finali.
+
 Autore: Simone Ragusini, matricola 945119, s.ragusini@campus.unimib.it.
 Revisione: 23 settembre 2026. Campione analizzato: invariato, fino all'8 luglio 2026.
 
@@ -16,12 +18,12 @@ Nessuna revisione può assicurare un voto: l'obiettivo è eliminare le lacune ve
 | Strumenti analitici non dichiarati | Python, pandas, NumPy, lifelines, SciPy, scikit-learn; separazione fra analisi e impaginazione | Slide 15, appendice al report, lockfile |
 | Due strumenti di visualizzazione non dimostrati | Matplotlib per le figure statiche; nuova analisi interattiva Plotly con tre grafici reali | Slide 15, `scripts/reproduce_published.py`, HTML autonomo |
 | Repository non indicato | URL leggibile e cliccabile, repository pubblico verificato | Slide 16, conclusione, README |
-| Riproducibilità troppo generica | Percorso senza API dagli aggregati pubblicati, controlli sui risultati e percorso separato di raccolta live | Slide 16, `docs/reproduction.md` |
+| Riproducibilità troppo generica | Percorso senza API dagli aggregati pubblicati, controlli sui risultati e percorso separato di raccolta live | Slide 16, `docs/pipeline/reproduction.md` |
 | Licenza non esplicita | MIT per il codice; CC BY 4.0 per presentazione e testi originali, come scelto dall'autore | LICENSE, NOTICE, slide 16–17 |
 | Proprietà dei dati | Esclusione esplicita dei dati dei provider dalle licenze del progetto | NOTICE, slide 16 |
 | Precisione statistica | Intervallo al giorno 30, definizione di S(t), dipendenza intra-pool e limiti delle osservazioni | Slide 14 e companion |
 | Accessibilità | Intervalli e valori nel tooltip, etichette oltre al colore, tabelle HTML alternative ai grafici | Companion interattivo |
-| Preparazione alla discussione | Dimostrazione pratica e domande metodologiche con risposte precise | `docs/oral_defense_revision.md` |
+| Preparazione alla discussione | Dimostrazione pratica e domande metodologiche con risposte precise | `docs/academic/oral_defense_revision.md` |
 
 ## Correzioni delle rappresentazioni
 

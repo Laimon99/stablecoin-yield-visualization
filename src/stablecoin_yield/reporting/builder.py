@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 from dataclasses import dataclass
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -703,7 +704,7 @@ def render_markdown(root: Path, summary: dict) -> str:
         ("fig_09_pool_archetypes", "Pool archetypes"),
         ("fig_10_hero_yield_frontier", "Hero joint screen"),
     ]:
-        lines.append(figure_markdown(figures.get(figure_id, {}), label))
+        lines.append(figure_markdown(figures.get(figure_id, {}), label, root))
     lines.extend(
         [
             "",
@@ -731,12 +732,13 @@ def render_markdown(root: Path, summary: dict) -> str:
     return "\n".join(lines)
 
 
-def figure_markdown(figure: dict, label: str) -> str:
+def figure_markdown(figure: dict, label: str, root: Path) -> str:
     if not figure:
         return ""
+    relative_png = os.path.relpath(root / figure["png"], start=get_paths(root).report_dir)
     return (
         f"### {label}\n\n"
-        f"![{figure['title']}]({figure['png']})\n\n"
+        f"![{figure['title']}]({Path(relative_png).as_posix()})\n\n"
         f"**Question:** {figure['question']}  \n"
         f"**Message:** {figure['message']}  \n"
         f"**Sample:** {figure['sample_size']}\n"
@@ -2089,7 +2091,7 @@ def technical_appendix_page(summary: dict, styles) -> list:
                 ("DeFiLlama yields host", "https://yields.llama.fi"),
                 ("DeFiLlama stablecoins host", "https://stablecoins.llama.fi"),
                 ("CoinGecko Demo API", "https://docs.coingecko.com/demo/reference/coins-markets"),
-                ("Project documentation", "docs/source_registry.md, docs/methodology.md, docs/data_dictionary.md"),
+                ("Project documentation", "docs/research/source_registry.md, docs/research/methodology.md, docs/pipeline/data_dictionary.md"),
             ],
             styles,
         ),

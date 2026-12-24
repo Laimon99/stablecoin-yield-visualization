@@ -1,5 +1,7 @@
 # Oral Defense Preparation
 
+> **July discussion notes.** These answers use the original analysis. See the [revised discussion](oral_defense_revision.md) and [final event definitions](../pipeline/refinement.md#corrections-and-sensitivity-checks).
+
 Each answer follows: Direct answer, Evidence, Method, Limitation, Implication. Final metrics refer to the full pipeline output generated on 2026-07-08.
 
 ## What is the main finding?

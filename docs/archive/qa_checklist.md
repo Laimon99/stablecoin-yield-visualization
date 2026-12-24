@@ -1,5 +1,7 @@
 # QA Checklist
 
+> **Project archive.** This record reflects the work at the time it was written. See the [documentation index](../README.md) for the current study and reproduction steps.
+
 Final QA date: 2026-07-08. Pipeline mode: `full`.
 
 ## Data QA
@@ -11,7 +13,7 @@ Final QA date: 2026-07-08. Pipeline mode: `full`.
 - [x] Nulls distinct from zero; TVL missingness warning retained.
 - [x] Duplicates handled through source IDs and quality checks.
 - [x] Outliers flagged and preserved: 32 APY observations above 1000 percent.
-- [x] Manual entity mapping rules documented in `docs/entity_resolution.md`.
+- [x] Manual entity mapping rules documented in `docs/research/entity_resolution.md`.
 - [x] Checksums recorded in raw manifest and release manifest.
 - [x] Missingness by critical field reported in `outputs/quality/data_quality_report.md`.
 - [x] Entity resolution confidence reported and low-confidence check passed.
@@ -19,7 +21,7 @@ Final QA date: 2026-07-08. Pipeline mode: `full`.
 
 ## Statistical QA
 
-- [x] Outcomes defined before analysis in `config/metrics.yaml` and `docs/methodology.md`.
+- [x] Outcomes defined before analysis in `config/metrics.yaml` and `docs/research/methodology.md`.
 - [x] Sample size reported: 250 pools and 137,095 pool-days.
 - [x] Baselines included through market overview and robustness checks.
 - [x] Heavy tails handled with medians, quantiles and explicit outlier warnings.
@@ -49,6 +51,6 @@ Final QA date: 2026-07-08. Pipeline mode: `full`.
 - [x] `uv run python scripts/reproduce_all.py --mode full`.
 - [x] Release manifest generated at `outputs/release_manifest.json`.
 - [x] Report and slides regenerated from full-mode tables.
-- [x] Oral defense notes prepared in `docs/oral_defense.md` and slide speaker notes.
+- [x] Oral defense notes prepared in `docs/academic/oral_defense.md` and slide speaker notes.
 
 Residual warnings are intentional and documented: 26 missing TVL values and 32 APY values above 1000 percent in the full panel.

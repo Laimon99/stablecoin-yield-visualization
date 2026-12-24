@@ -12,7 +12,7 @@ A pool can advertise a high annual rate even if that rate lasts only a few days.
 
 The analysis covers **137,095 daily observations** across **84 protocols and 25 blockchains** from 11 February 2022 to 8 July 2026. I used Python to analyze DeFiLlama pool histories and check stablecoin prices against CoinGecko. The two PDFs and interactive charts present the results.
 
-[Read the methodology](docs/refinement.md) · [Explore the source registry](docs/source_registry.md)
+[Read the methodology](docs/pipeline/refinement.md) · [Explore the source registry](docs/research/source_registry.md)
 
 ## Key findings
 
@@ -62,7 +62,7 @@ uv sync --frozen --extra dev
 uv run python scripts/refine_submission.py
 ```
 
-The final command checks event headlines against the published table and rebuilds static charts without API calls. Add `--output-dir PATH` to write the graphics elsewhere. See the [reproduction details](docs/refinement.md#public-aggregate-reconstruction).
+The final command checks event headlines against the published table and rebuilds static charts without API calls. Add `--output-dir PATH` to write the graphics elsewhere. See the [reproduction details](docs/pipeline/refinement.md#public-aggregate-reconstruction).
 
 <details>
 <summary>Quality checks, live data and environment notes</summary>
@@ -82,11 +82,13 @@ This writes new outputs and results can change with provider data. Provider term
 
 On Windows with Python 3.11 and accented checkout paths, use `$env:PYTHONPATH = (Resolve-Path src).Path` if editable imports fail.
 
-The optional PowerPoint builder requires Codex's Artifact Tool runtime. See [presentation rebuilding](docs/refinement.md#presentation-rebuilding) for the academic source deck. The portfolio PDFs are separate editions.
+The optional PowerPoint builder requires Codex's Artifact Tool runtime. See [presentation rebuilding](docs/pipeline/refinement.md#presentation-rebuilding) for the academic source deck. The portfolio PDFs are separate editions.
 
 </details>
 
 ## Supporting material
+
+[Browse the documentation](docs/README.md) for research methods, pipeline details, course materials and project history.
 
 | Artifact | Purpose |
 | --- | --- |
@@ -96,7 +98,7 @@ The optional PowerPoint builder requires Codex's Artifact Tool runtime. See [pre
 
 ## Academic archive
 
-The [exam archive](docs/exam_submission.md) links to the original submission, editable PowerPoint, earlier reports and checksums. The [September 2026 release](https://github.com/Laimon99/stablecoin-yield-visualization/releases/tag/exam-2026-09-23) preserves the exam version. The portfolio editions use the same final analysis.
+The [exam archive](docs/academic/exam_submission.md) links to the original submission, editable PowerPoint, earlier reports and checksums. The [September 2026 release](https://github.com/Laimon99/stablecoin-yield-visualization/releases/tag/exam-2026-09-23) preserves the exam version. The portfolio editions use the same final analysis.
 
 ## About the author
 

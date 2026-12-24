@@ -1,5 +1,7 @@
 # Exam Presentation Integrity
 
+> **Original 14-slide deck.** This record covers the July presentation. The [September submission](exam_submission.md) has 17 pages and separate checksums.
+
 The PowerPoint submitted with the public portfolio release is the accepted 14-slide exam deck.
 It is intentionally preserved without visual or content changes during repository cleanup.
 

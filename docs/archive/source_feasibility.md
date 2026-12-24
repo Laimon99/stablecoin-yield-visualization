@@ -1,5 +1,7 @@
 # Source Feasibility Report
 
+> **Project archive.** This record reflects the work at the time it was written. See the [documentation index](../README.md) for the current study and reproduction steps.
+
 Date: 2026-07-08.
 
 ## Summary

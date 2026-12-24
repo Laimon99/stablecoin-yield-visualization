@@ -1,5 +1,7 @@
 # Visualization Storyboard
 
+> **Project archive.** This record reflects the work at the time it was written. See the [documentation index](../README.md) for the current study and reproduction steps.
+
 ## Act 1 - The Promise
 
 Question: How broad is the observed stablecoin yield universe?
