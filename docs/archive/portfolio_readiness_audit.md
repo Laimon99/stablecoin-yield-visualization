@@ -1,5 +1,7 @@
 # Public Portfolio Readiness Audit
 
+> **Project archive.** This record reflects the work at the time it was written. See the [documentation index](../README.md) for the current study and reproduction steps.
+
 Audit date: 2026-08-30.
 
 ## Release Criteria

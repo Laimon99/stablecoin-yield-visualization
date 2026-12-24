@@ -1,5 +1,7 @@
 # Data Dictionary
 
+> **Schema reference.** For observed coverage, see the [data quality report](../../outputs/quality/data_quality_report.md) and [mechanism coverage table](../../outputs/refinement/mechanism_coverage.csv).
+
 This file defines the canonical schema. Field-level coverage and observed ranges will be updated after G2/G3.
 
 ## `pools`

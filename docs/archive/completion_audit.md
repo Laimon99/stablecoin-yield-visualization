@@ -1,19 +1,21 @@
 # Academic Completion Audit
 
+> **Project archive.** This record reflects the work at the time it was written. See the [documentation index](../README.md) for the current study and reproduction steps.
+
 Audit date: 2026-07-11. Scope: academic requirements, analytical implementation and
 presentation-review remediation. Public-repository readiness is assessed separately in
-`docs/portfolio_readiness_audit.md`.
+`docs/archive/portfolio_readiness_audit.md`.
 
 ## Verification Summary
 
 | Requirement | Evidence | Result |
 | --- | --- | --- |
 | Repository inspected before implementation | Source docs and pasted specification read before implementation | Complete |
-| Course requirements extracted | `docs/course_requirements.md` | Complete |
-| Project charter and research questions | `docs/project_charter.md`, `docs/research_questions.md` | Complete |
-| Source registry and current source verification | `docs/source_registry.md`, `docs/source_feasibility.md`, `scripts/verify_sources.py`, contract tests | Complete |
+| Course requirements extracted | `docs/academic/course_requirements.md` | Complete |
+| Project charter and research questions | `docs/archive/project_charter.md`, `docs/research/research_questions.md` | Complete |
+| Source registry and current source verification | `docs/research/source_registry.md`, `docs/archive/source_feasibility.md`, `scripts/verify_sources.py`, contract tests | Complete |
 | Raw data collected and preserved locally | Private `data/raw/` snapshot and manifest; excluded from public distribution under provider terms | Complete |
-| Canonical schema and entity resolution | `data/processed/`, `docs/data_dictionary.md`, `docs/entity_resolution.md` | Complete |
+| Canonical schema and entity resolution | `data/processed/`, `docs/pipeline/data_dictionary.md`, `docs/research/entity_resolution.md` | Complete |
 | Cleaning and data-quality report | `outputs/quality/data_quality_report.md`, `outputs/quality/data_quality_checks.csv` | Complete with warnings |
 | Analytical dataset | `data/analytical/pool_day_panel.parquet`, 137,095 pool-days | Complete |
 | Yield episode definition and analysis | `config/metrics.yaml`, `outputs/tables/yield_episodes.csv`, `outputs/tables/episode_survival.csv` | Complete |
@@ -21,7 +23,7 @@ presentation-review remediation. Public-repository readiness is assessed separat
 | Final visualizations and hero visualization | `outputs/figures/`, especially `fig_10_hero_yield_frontier.*` | Complete |
 | Complete report | `outputs/report/stablecoin_yield_report.md`, `outputs/report/stablecoin_yield_report.pdf` | Complete |
 | Presentation | 14-slide `outputs/presentation/stablecoin_yield_presentation.pptx`, 14 speaker notes, deterministic chart assets, Artifact Tool and Microsoft PowerPoint contact sheets, `presentation_qa.md` | Complete |
-| Oral defense preparation | `docs/oral_defense.md`, speaker notes in PPTX inspect file | Complete |
+| Oral defense preparation | `docs/academic/oral_defense.md`, speaker notes in PPTX inspect file | Complete |
 | Tests | `tests/`; final lint/test commands passed | Complete |
 | Documentation | `docs/`, `README.md`, source/methodology/limitations/QA docs | Complete |
 | Reproducible clean pipeline | `uv run python scripts/reproduce_all.py --mode full` completed; manifest generated | Complete |

@@ -123,7 +123,7 @@ Event response checkpoints: {"-7": {"median_apy": 6.53, "median_tvl_index": 1.00
 
 ### Yield universe
 
-![Yield universe: APY comparisons need category and capacity context](outputs/figures/fig_01_yield_universe.png)
+![Yield universe: APY comparisons need category and capacity context](../figures/fig_01_yield_universe.png)
 
 **Question:** What is the observed stablecoin yield universe?  
 **Message:** The sample covers multiple pool types and chains, so APY should not be compared without stratification.  
@@ -131,7 +131,7 @@ Event response checkpoints: {"-7": {"median_apy": 6.53, "median_tvl_index": 1.00
 
 ### APY distribution
 
-![Headline APY is heavy-tailed, so medians matter](outputs/figures/fig_02_apy_distribution.png)
+![Headline APY is heavy-tailed, so medians matter](../figures/fig_02_apy_distribution.png)
 
 **Question:** How are APY observations distributed?  
 **Message:** A small number of extreme APY observations pulls the mean above the median.  
@@ -139,7 +139,7 @@ Event response checkpoints: {"-7": {"median_apy": 6.53, "median_tvl_index": 1.00
 
 ### Episode survival
 
-![Most high-yield episodes fade quickly in the observed sample](outputs/figures/fig_03_episode_survival.png)
+![Most high-yield episodes fade quickly in the observed sample](../figures/fig_03_episode_survival.png)
 
 **Question:** How long do APY >= 10 percent episodes last?  
 **Message:** Kaplan-Meier survival declines steeply at short durations, with censored active episodes retained.  
@@ -147,7 +147,7 @@ Event response checkpoints: {"-7": {"median_apy": 6.53, "median_tvl_index": 1.00
 
 ### Ranking churn
 
-![Top-yield membership changes as the horizon widens](outputs/figures/fig_04_ranking_churn.png)
+![Top-yield membership changes as the horizon widens](../figures/fig_04_ranking_churn.png)
 
 **Question:** How stable are top-yield rankings?  
 **Message:** Heatmap cells show separate top-k means; pooled text summaries weight each valid observed-date/top-k comparison equally.  
@@ -155,7 +155,7 @@ Event response checkpoints: {"-7": {"median_apy": 6.53, "median_tvl_index": 1.00
 
 ### APY and TVL event response
 
-![After APY jumps, yield and TVL move on different clocks](outputs/figures/fig_07_apy_tvl_relationship.png)
+![After APY jumps, yield and TVL move on different clocks](../figures/fig_07_apy_tvl_relationship.png)
 
 **Question:** Are APY jumps followed by TVL changes and compression?  
 **Message:** Event-time patterns are observational and use TVL change only as a proxy.  
@@ -163,7 +163,7 @@ Event response checkpoints: {"-7": {"median_apy": 6.53, "median_tvl_index": 1.00
 
 ### Peg-stress context
 
-![Peg stress changes the denominator behind nominal yield](outputs/figures/fig_08_depeg_event_study.png)
+![Peg stress changes the denominator behind nominal yield](../figures/fig_08_depeg_event_study.png)
 
 **Question:** How do APY and price behave around stablecoin peg stress?  
 **Message:** A depeg window makes nominal APY harder to interpret without price context.  
@@ -171,7 +171,7 @@ Event response checkpoints: {"-7": {"median_apy": 6.53, "median_tvl_index": 1.00
 
 ### Pool archetypes
 
-![Pool archetypes separate yield level, persistence and capacity](outputs/figures/fig_09_pool_archetypes.png)
+![Pool archetypes separate yield level, persistence and capacity](../figures/fig_09_pool_archetypes.png)
 
 **Question:** Do pools cluster into interpretable profiles?  
 **Message:** Exploratory clusters summarize patterns but are not labels of safety or quality.  
@@ -179,7 +179,7 @@ Event response checkpoints: {"-7": {"median_apy": 6.53, "median_tvl_index": 1.00
 
 ### Hero joint screen
 
-![High yield is common; persistent high yield with capacity is rarer](outputs/figures/fig_10_hero_yield_frontier.png)
+![High yield is common; persistent high yield with capacity is rarer](../figures/fig_10_hero_yield_frontier.png)
 
 **Question:** Which pools combine APY, persistence and TVL?  
 **Message:** Only a subset sits above median APY, persistence and TVL simultaneously; this is a joint threshold screen, not a recommendation.  

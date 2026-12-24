@@ -1,5 +1,7 @@
 # Discussione della versione revisionata
 
+> **Materiale per la discussione.** Per i risultati definitivi e le verifiche di sensibilità consulta la [versione finale di settembre](exam_submission.md).
+
 Simone Ragusini, 945119, s.ragusini@campus.unimib.it.
 
 ## Percorso di esposizione

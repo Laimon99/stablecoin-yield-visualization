@@ -1,8 +1,8 @@
 {
   "project": "stablecoin_yield",
   "mode": "full",
-  "created_at": "2026-09-23T19:18:31.049908Z",
-  "file_count": 164,
+  "created_at": "2026-12-24T22:19:57.840564Z",
+  "file_count": 170,
   "files": [
     {
       "path": ".env.example",
@@ -46,8 +46,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 7547,
-      "checksum": "sha256:f448201301910e8bab4aea06cd624cd8b809a2a53d862ad33adabed6fd529619"
+      "size_bytes": 7714,
+      "checksum": "sha256:52c155cc3c63937631a5109c7532db048278aa5a3574c16c5908bed95482c157"
     },
     {
       "path": "config/metrics.yaml",
@@ -75,124 +75,144 @@
       "checksum": "sha256:e58e3e4bb0f40450fbfaf41fdb48b89a3b44c1139d6025f75938cc1690e22710"
     },
     {
-      "path": "docs/completion_audit.md",
-      "size_bytes": 5169,
-      "checksum": "sha256:1aa1fbe40417fe54441eede18ae2dac2d80199bacf2541e479f2d5b90a5f6484"
+      "path": "docs/README.md",
+      "size_bytes": 3361,
+      "checksum": "sha256:40fcd448cf5f0d892df1382a11c5b1626e83883d9ead7af90f38439d883db904"
     },
     {
-      "path": "docs/course_requirements.md",
-      "size_bytes": 5555,
-      "checksum": "sha256:f50e72affc27835b18a77d6966cdd7244ce1a97744350ac1a29b5cf133db6c36"
+      "path": "docs/academic/course_requirements.md",
+      "size_bytes": 5824,
+      "checksum": "sha256:fc0eb43977144dc36d17cf92cafff96875682e6333515bbdb6864ba4fe23bff3"
     },
     {
-      "path": "docs/data_dictionary.md",
-      "size_bytes": 7375,
-      "checksum": "sha256:d05966242937aaa85e790bc4116bc4cc7a17504be41fa36ca6193f021d820ceb"
+      "path": "docs/academic/exam_presentation_integrity.md",
+      "size_bytes": 794,
+      "checksum": "sha256:33215fea43a4aed64d85d1049087ee8223346fede820dba4c2d4468747b792dc"
     },
     {
-      "path": "docs/decision_log.md",
-      "size_bytes": 6843,
-      "checksum": "sha256:7e942a0d28f7e9df657b00b2e4022606aac3ab8234af8605f38eabd0a65dc30c"
+      "path": "docs/academic/exam_submission.md",
+      "size_bytes": 2515,
+      "checksum": "sha256:407886de1d3dc9ac5c25de2fba31757753cbd20a53d7d094aa9aae981921b715"
     },
     {
-      "path": "docs/entity_resolution.md",
+      "path": "docs/academic/feedback_response.md",
+      "size_bytes": 4947,
+      "checksum": "sha256:3fc1118f730e0fced76ae66ac0ad81a7296da386a6576f5cb8875568b550f360"
+    },
+    {
+      "path": "docs/academic/oral_defense.md",
+      "size_bytes": 7106,
+      "checksum": "sha256:7d6aebe7e6c8bb6267322cd909860bea08c19fa3cf474d8ca690e52bdd435198"
+    },
+    {
+      "path": "docs/academic/oral_defense_revision.md",
+      "size_bytes": 4180,
+      "checksum": "sha256:60bd9c61c2d3ab6bc99e9d19040f2d311347e9f5846674e3e35b068b6682d1b1"
+    },
+    {
+      "path": "docs/archive/completion_audit.md",
+      "size_bytes": 5419,
+      "checksum": "sha256:109608fb7a2c1e463f1e24ac2ce140c05eb9de098861c7000442cfdda9f8c99d"
+    },
+    {
+      "path": "docs/archive/decision_log.md",
+      "size_bytes": 7040,
+      "checksum": "sha256:35082e9cee78006cd740a41a86b9f817b08b200336f631b2c7b64678ea3c79ca"
+    },
+    {
+      "path": "docs/archive/implementation_plan.md",
+      "size_bytes": 3775,
+      "checksum": "sha256:546275e8d14573555c529f42c0a3f905962c7392af09fa5f89c0ade434b685b7"
+    },
+    {
+      "path": "docs/archive/portfolio_readiness_audit.md",
+      "size_bytes": 2473,
+      "checksum": "sha256:e3b5e4c60fa3989248c6a415c47448037627ff1fade869dd0380139ec8174160"
+    },
+    {
+      "path": "docs/archive/project_charter.md",
+      "size_bytes": 4286,
+      "checksum": "sha256:f51fa5a2f284398619f1b065449e9a4e4f51f4b64def0d1c26ad331678a2389b"
+    },
+    {
+      "path": "docs/archive/qa_checklist.md",
+      "size_bytes": 2838,
+      "checksum": "sha256:5d41a849821bf44e53f24551d64ef8d2e3cae80f5e579879088149049990fead"
+    },
+    {
+      "path": "docs/archive/report_outline.md",
+      "size_bytes": 553,
+      "checksum": "sha256:93b4f329e50aa3372a8d46f46b9ffccf726b6692f185f76830ae1724fc536fc8"
+    },
+    {
+      "path": "docs/archive/risk_register.md",
+      "size_bytes": 2532,
+      "checksum": "sha256:4fbfd20909ce57bbd96595d3ee82f818f34ab6be8853c3462f6ad029697ed28d"
+    },
+    {
+      "path": "docs/archive/source_feasibility.md",
+      "size_bytes": 3247,
+      "checksum": "sha256:d87c77fca74c59199bfb1741bbb7ec55b879d20a860a610d12a88189c2250f76"
+    },
+    {
+      "path": "docs/archive/visualization_storyboard.md",
+      "size_bytes": 1578,
+      "checksum": "sha256:c210e7cd32048adcb92e4e7e70877875fcd09078fbffa26ae549ab13b0eaf390"
+    },
+    {
+      "path": "docs/methodology.md",
+      "size_bytes": 261,
+      "checksum": "sha256:bfaa17a8acdf620069c596eaa1ab00ea3443b1a55906f7b374fe867ef9673b78"
+    },
+    {
+      "path": "docs/pipeline/data_dictionary.md",
+      "size_bytes": 7580,
+      "checksum": "sha256:ff3031fe7150e918b289ba0022f21ffa756c4615fd47f13110b7fdb0498330e7"
+    },
+    {
+      "path": "docs/pipeline/refinement.md",
+      "size_bytes": 5242,
+      "checksum": "sha256:b3850fc9e08c10790df82cba90a8763291e50f87e3162ff7995d8b6e0424757b"
+    },
+    {
+      "path": "docs/pipeline/reproduction.md",
+      "size_bytes": 5290,
+      "checksum": "sha256:bef7da701b60e044ab2757555081df53e60a665da5ca5230c7c4adeb3bf89af9"
+    },
+    {
+      "path": "docs/refinement.md",
+      "size_bytes": 561,
+      "checksum": "sha256:4c9c818f228b89cb830cdaa086c22220d3b30463e3fcae0fc32fff6c62b84256"
+    },
+    {
+      "path": "docs/research/entity_resolution.md",
       "size_bytes": 1888,
       "checksum": "sha256:48842850de83883381fd9bdb7fcd8e65ca3b86d9a361d2e8a579bdd1e8a1a860"
     },
     {
-      "path": "docs/exam_presentation_integrity.md",
-      "size_bytes": 637,
-      "checksum": "sha256:6d1c4fc7b334a656939d63c42552152904ed787c745b0c15a5a2befa81292cf4"
-    },
-    {
-      "path": "docs/exam_submission.md",
-      "size_bytes": 2485,
-      "checksum": "sha256:4dc4dac2d226052828f18cfae375f39fe7c42a77e33290403e09642981468646"
-    },
-    {
-      "path": "docs/feedback_response.md",
-      "size_bytes": 4775,
-      "checksum": "sha256:551d3bfd4dba7616cbe97cd5d940b8a3be8a0d024a5418e2f76443da538a31ab"
-    },
-    {
-      "path": "docs/implementation_plan.md",
-      "size_bytes": 3561,
-      "checksum": "sha256:73fa8092909f7449a6171e957619aa56364d147d716a9670b6d30e9d71d6c63e"
-    },
-    {
-      "path": "docs/limitations_ethics.md",
+      "path": "docs/research/limitations_ethics.md",
       "size_bytes": 2053,
       "checksum": "sha256:9477464f6e73ed5d734b86de661f81b61457477c04fe133feff701c7c0032301"
     },
     {
-      "path": "docs/methodology.md",
-      "size_bytes": 5387,
-      "checksum": "sha256:93bd51433c25da9fcfda2eb19bbf68c5ac1d85f5b0c72095a751df642435fefa"
+      "path": "docs/research/methodology.md",
+      "size_bytes": 5557,
+      "checksum": "sha256:2be910fbaeab17f1765aa4c5527213f670b390dfb4603f524e7267dde05f2446"
     },
     {
-      "path": "docs/oral_defense.md",
-      "size_bytes": 6887,
-      "checksum": "sha256:c278d4788d065e9c69548110b319b278e0f21fb9b39ba5e951a5c7c6ea851b99"
-    },
-    {
-      "path": "docs/oral_defense_revision.md",
-      "size_bytes": 4021,
-      "checksum": "sha256:8c90b2f5e2a2d79b3acf81c1cd73c3c5c214a1bff94be6e98fb8b80e489ee46d"
-    },
-    {
-      "path": "docs/portfolio_readiness_audit.md",
-      "size_bytes": 2301,
-      "checksum": "sha256:e57a7ad89fc143b58ba1efe5cf789064be6f772f4f452b45a5e8afce682e2138"
-    },
-    {
-      "path": "docs/project_charter.md",
-      "size_bytes": 4114,
-      "checksum": "sha256:32b8f5508475c85caa862262f6645e0791f2e6e83e3f3c06a27cbf725615fafa"
-    },
-    {
-      "path": "docs/qa_checklist.md",
-      "size_bytes": 2639,
-      "checksum": "sha256:028b77fa042f58d61334daac45ca53fe69e8e6d06063bbf6825ccf9a7cbe5903"
-    },
-    {
-      "path": "docs/refinement.md",
-      "size_bytes": 5075,
-      "checksum": "sha256:1b2e3e03a3fb9131d60971e4539859293a948e918f5da6fe79f0ca51e251ea7a"
-    },
-    {
-      "path": "docs/report_outline.md",
-      "size_bytes": 381,
-      "checksum": "sha256:bcda557ec1752d04ac127aa390593e65408d94c3ecb3b59e0d94861f31d0884b"
-    },
-    {
-      "path": "docs/reproduction.md",
-      "size_bytes": 5199,
-      "checksum": "sha256:abc2383d8bdd6f5ba3e36dbb5743863de102164c973187a2a5e6443c8405fbae"
-    },
-    {
-      "path": "docs/research_questions.md",
+      "path": "docs/research/research_questions.md",
       "size_bytes": 2047,
       "checksum": "sha256:6b127f600906216d1fcd8e8a7bd2082f59db550c914ed024cd7be4598e6b582a"
     },
     {
-      "path": "docs/risk_register.md",
-      "size_bytes": 2342,
-      "checksum": "sha256:d807247b9eb8e94de512f546c93327afff10d8f678ab11086fff97c5dce78e67"
-    },
-    {
-      "path": "docs/source_feasibility.md",
-      "size_bytes": 3075,
-      "checksum": "sha256:9e4354469f765c97cf3dc0c33f95e8cb064bca5732a1e917e69a24061892f09a"
-    },
-    {
-      "path": "docs/source_registry.md",
+      "path": "docs/research/source_registry.md",
       "size_bytes": 5368,
       "checksum": "sha256:66afa76d1c3accfabfb53450dda08aeab337f368758ecf83a5d846b458d464f7"
     },
     {
-      "path": "docs/visualization_storyboard.md",
-      "size_bytes": 1406,
-      "checksum": "sha256:8e9692ff680fd0377e83c4bfb34c28090b16efebf8a176127301b56b1c0c9eca"
+      "path": "docs/source_registry.md",
+      "size_bytes": 171,
+      "checksum": "sha256:3f4465e58819a715e1eb7ae38b69f3b3c768315cd6eb735747f9c473da308dd7"
     },
     {
       "path": "outputs/analysis_manifest.json",
@@ -253,6 +273,16 @@
       "path": "outputs/figures/figure_registry.csv",
       "size_bytes": 3013,
       "checksum": "sha256:ec448fb609ec941e8b78d16c59a02f9cacdd02c9363198d345c05595090f9662"
+    },
+    {
+      "path": "outputs/portfolio/stablecoin-yield-executive-summary.pdf",
+      "size_bytes": 235574,
+      "checksum": "sha256:9ef6b88eade2759f23c5d87705a9d98c8c51119fe7ef26d8adad9ec1375d3144"
+    },
+    {
+      "path": "outputs/portfolio/stablecoin-yield-study.pdf",
+      "size_bytes": 543734,
+      "checksum": "sha256:0127071b7ce542dea02b2a0890f7639bcf255b13da7d659ae653fd0bc9e9ade4"
     },
     {
       "path": "outputs/presentation/presentation_qa.md",
@@ -366,8 +396,8 @@
     },
     {
       "path": "outputs/report/stablecoin_yield_report.md",
-      "size_bytes": 14931,
-      "checksum": "sha256:efb10d88e60ac37d0ac20149a265eaca5a3a60e20dbc12c7f4ffec6bc9ed6cc1"
+      "size_bytes": 14891,
+      "checksum": "sha256:c012d9841737bb4a3c0f3e0a490a36a6895d952d2cc41a7bc6a6f57ca4a01ce5"
     },
     {
       "path": "outputs/report/stablecoin_yield_report.pdf",
@@ -516,8 +546,8 @@
     },
     {
       "path": "scripts/build_revised_presentation.mjs",
-      "size_bytes": 74241,
-      "checksum": "sha256:129587b6a62e58dba4305c5f173347886bd3d6d3294728530cf44e423bbb8ccf"
+      "size_bytes": 74250,
+      "checksum": "sha256:aee406f9e2c7178b77a437d7df68222d3ac9697f2647d38856d56cd8f341253f"
     },
     {
       "path": "scripts/build_revision_report.py",
@@ -671,13 +701,13 @@
     },
     {
       "path": "src/stablecoin_yield/reporting/builder.py",
-      "size_bytes": 111847,
-      "checksum": "sha256:1713406a7e73df6e3c48c2a5d2d10d2b2c3fbd0e5682d38091fc6d36a14e9dee"
+      "size_bytes": 112009,
+      "checksum": "sha256:0203a2162c5fb7463aa6230ae193e69ea92408dc40f257c4a0590b8dce3d65e9"
     },
     {
       "path": "src/stablecoin_yield/reproducibility.py",
-      "size_bytes": 4389,
-      "checksum": "sha256:00a36ef7ba6dd8b665589e1095c181ade9980732ba4f56aeaa62794ce8ac45d8"
+      "size_bytes": 4672,
+      "checksum": "sha256:095e279c4077d0725f962e1bb318bb9731808121c9eea8c8c2367d55a665690d"
     },
     {
       "path": "src/stablecoin_yield/source_verification.py",
@@ -756,8 +786,8 @@
     },
     {
       "path": "tests/integration/test_report_generation.py",
-      "size_bytes": 2043,
-      "checksum": "sha256:66e7526660d9f7a06b43cfcc8da8728f25f2cd1b02ad9d7addc8d9c6b8b3ca82"
+      "size_bytes": 2725,
+      "checksum": "sha256:d641c2848a03c6a5d53cbe6fb5be54be7bd5457db1ef559ee0cde67a7ea5c842"
     },
     {
       "path": "tests/integration/test_revised_evidence.py",
@@ -776,8 +806,8 @@
     },
     {
       "path": "tests/regression/test_release_manifest.py",
-      "size_bytes": 1890,
-      "checksum": "sha256:7823b84b1cc554dc90772102f8b65324227223455e3f61877abfdf0fe3df27cf"
+      "size_bytes": 2840,
+      "checksum": "sha256:d396fc8e04fcdb4f52402fb4edc22cd240df3d1676a25ffd530cb1f8092077b2"
     },
     {
       "path": "tests/unit/__init__.py",

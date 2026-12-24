@@ -1,6 +1,8 @@
 # Implementation Plan
 
-Final status: all stages G0-G8 were executed in full mode on 2026-07-08. Evidence is summarized in `docs/completion_audit.md` and `outputs/release_manifest.json`.
+> **Project archive.** This record reflects the work at the time it was written. See the [documentation index](../README.md) for the current study and reproduction steps.
+
+Final status: all stages G0-G8 were executed in full mode on 2026-07-08. Evidence is summarized in `docs/archive/completion_audit.md` and `outputs/release_manifest.json`.
 
 ## Stage G0 - Project Framing
 
@@ -12,7 +14,7 @@ Tasks:
 
 Acceptance criteria:
 
-- `docs/course_requirements.md`, `docs/project_charter.md`, `docs/research_questions.md` and `docs/risk_register.md` exist.
+- `docs/academic/course_requirements.md`, `docs/archive/project_charter.md`, `docs/research/research_questions.md` and `docs/archive/risk_register.md` exist.
 - Primary question is measurable and not a pool ranking.
 
 ## Stage G1 - Source Feasibility

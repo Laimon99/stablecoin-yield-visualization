@@ -1,5 +1,7 @@
 # Report Outline
 
+> **Project archive.** This record reflects the work at the time it was written. See the [documentation index](../README.md) for the current study and reproduction steps.
+
 1. Abstract
 2. Introduction
 3. Research questions

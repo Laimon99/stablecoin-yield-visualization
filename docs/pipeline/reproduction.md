@@ -1,9 +1,10 @@
-# Reproducing the evidence
+# Reproducing earlier results
 
 Repository: https://github.com/Laimon99/stablecoin-yield-visualization
 
-For the **latest refined submission**, use [refinement.md](refinement.md).
-The commands below preserve the earlier aggregate evidence for comparison.
+> **Earlier analysis.** To rebuild the charts in the current study, follow the
+> [public aggregate instructions](refinement.md#public-aggregate-reconstruction).
+> The commands below reproduce earlier results or collect new provider data.
 
 ## 1. Published aggregates, no API access
 

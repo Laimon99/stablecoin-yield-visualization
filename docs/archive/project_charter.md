@@ -1,5 +1,7 @@
 # Project Charter
 
+> **Project archive.** This record reflects the work at the time it was written. See the [documentation index](../README.md) for the current study and reproduction steps.
+
 ## Title
 
 The Price of Yield: Persistence, Mechanisms and TVL Response in Stablecoin DeFi.

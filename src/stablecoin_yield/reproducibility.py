@@ -75,9 +75,12 @@ def iter_release_files(root: Path) -> list[Path]:
         ".gitattributes",
         ".gitignore",
         "outputs/analysis_manifest.json",
+        "outputs/portfolio/stablecoin-yield-study.pdf",
+        "outputs/portfolio/stablecoin-yield-executive-summary.pdf",
     ]
     include_globs = {
-        "docs": ["*.md"],
+        # Only package the public sections. Private course files may also live under docs/.
+        "docs": ["*.md", "research/*.md", "pipeline/*.md", "academic/*.md", "archive/*.md"],
         "outputs/figures": ["*.png", "figure_registry.csv"],
         "outputs/tables": [
             "apy_tvl_event_response.csv",
