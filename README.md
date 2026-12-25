@@ -110,7 +110,7 @@ The [exam archive](docs/academic/exam_submission.md) links to the original submi
 
 ## About the author
 
-**Simone Ragusini** · [GitHub](https://github.com/Laimon99) · [LinkedIn](https://www.linkedin.com/in/simone-ragusini-b25191219/)
+**Simone Ragusini** · [GitHub](https://github.com/Laimon99) · [LinkedIn](https://www.linkedin.com/in/simone-ragusini/)
 
 I’m a freelance software engineer and MSc Data Science student at the University of Milano-Bicocca. I built this project for my Data Visualization course, from collecting and validating the data to designing the charts and writing the study.
 
