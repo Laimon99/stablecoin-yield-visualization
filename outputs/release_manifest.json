@@ -1,7 +1,7 @@
 {
   "project": "stablecoin_yield",
   "mode": "full",
-  "created_at": "2026-12-24T22:44:17.555104Z",
+  "created_at": "2026-12-25T09:29:08.406133Z",
   "file_count": 171,
   "files": [
     {
@@ -856,8 +856,8 @@
     },
     {
       "path": "uv.lock",
-      "size_bytes": 474296,
-      "checksum": "sha256:2da744f10728ee8e5cdd4929748dc39b706abf280490aa069e035c03ee04fe81"
+      "size_bytes": 475861,
+      "checksum": "sha256:ab720d501706efacd1b493cf512cfebda192c81cc92a2f77841c26d56145a991"
     }
   ]
 }
