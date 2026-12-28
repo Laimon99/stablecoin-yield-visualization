@@ -2,7 +2,7 @@
 
 **How long does a double-digit stablecoin yield last?** Across 250 pools, the median episode at or above 10% annual percentage yield (APY) lasted **two days**. An estimated **6.22%** lasted beyond 30 days.
 
-**[View the visual study (PDF, 17 slides)](outputs/portfolio/stablecoin-yield-study.pdf)** · [Read the executive summary (PDF, 5 slides)](outputs/portfolio/stablecoin-yield-executive-summary.pdf)
+**[View the visual study (PDF, 17 slides)](outputs/portfolio/stablecoin-yield-study.pdf)** · [Explore the case study](https://simone-ragusini.trail-seahorse.workers.dev/en/projects/stablecoin-yield)
 
 ![Estimated share of 2,668 high-yield episodes still at or above 10% APY over time. The curve falls steeply in the first few days and reaches 6.22% at day 30.](outputs/refinement/survival_static.png)
 
@@ -12,7 +12,7 @@ A pool can advertise a high annual rate even if that rate lasts only a few days.
 
 The analysis covers **137,095 daily observations** across **84 protocols and 25 blockchains** from 11 February 2022 to 8 July 2026. I used Python to analyze DeFiLlama pool histories and check stablecoin prices against CoinGecko. The two PDFs and interactive charts present the results.
 
-[Read the methodology](docs/pipeline/refinement.md) · [Explore the source registry](docs/research/source_registry.md)
+[Read the executive summary (PDF, 5 slides)](outputs/portfolio/stablecoin-yield-executive-summary.pdf) · [Read the methodology](docs/pipeline/refinement.md) · [Explore the source registry](docs/research/source_registry.md)
 
 ## Key findings
 

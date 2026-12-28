@@ -46,8 +46,8 @@
     },
     {
       "path": "README.md",
-      "size_bytes": 8163,
-      "checksum": "sha256:818994b04a9fa2058ef75ad4168bc8e87b63049585573ad88953c87d87217190"
+      "size_bytes": 8272,
+      "checksum": "sha256:9741a659c174ccc9a90571590c96a46e91a8dd82304ac955bf7645ed60e555fb"
     },
     {
       "path": "config/metrics.yaml",
